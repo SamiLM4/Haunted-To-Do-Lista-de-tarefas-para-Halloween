@@ -4,4 +4,5 @@
 Ao criar uma tarefa, poderá ser marcado como concluida e depois excluida da lista
 
 <img width="422" height="865" alt="image" src="https://github.com/user-attachments/assets/d374eba8-2c60-44e0-a945-9d6081f53811" />
-<img width="367" height="136" alt="image" src="https://github.com/user-attachments/assets/1e0dff22-4f1a-47b1-bf39-6762835ff30c" />
+<img width="412" height="883" alt="image" src="https://github.com/user-attachments/assets/5cdf3b4f-6e4e-4c39-aecf-584c8b63eaac" />
+
